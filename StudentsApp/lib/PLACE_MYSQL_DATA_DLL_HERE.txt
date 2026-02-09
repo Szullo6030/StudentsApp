@@ -1,0 +1,4 @@
+Tedd ide a MySql.Data.dll fájlt (MySQL Connector/NET-ből).
+- Letöltés: https://dev.mysql.com/downloads/connector/net/
+- Csomagold ki, és a MySql.Data.dll-t másold ebbe a 'lib' mappába.
+- Ezután a projekt le fog fordulni NuGet nélkül.
